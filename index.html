@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Formulario para Calculadora</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+  }
+
+  .contenedor {
+    width: 350px;
+    background: rgb(255, 254, 180);
+    padding: 20px;
+    margin: 80px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #efffa9;
+  }
+
+  input[type="text"] {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+  }
+
+  .boton {
+    width: 100%;
+    padding: 10px;
+    background: #ffb8ed;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .boton:hover {
+    background: #0056b3;
+  }
+
+  .titulo {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+  <div class="titulo">Calculadora</div>
+
+  <form action="calcular.php" method="post">
+
+    <div>Ingrese primer valor:</div>
+    <input type="text" name="valor1" required>
+
+    <div>Ingrese segundo valor:</div>
+    <input type="text" name="valor2" required>
+
+    <div>
+      <input type="radio" name="radio1" value="suma" required> Sumar
+      <br>
+      <input type="radio" name="radio1" value="resta"> Restar
+      <br>
+      <input type="radio" name="radio1" value="multiplicacion"> Multiplicacion
+      <br>
+      <input type="radio" name="radio1" value="division"> Division
+      <br><br>
+    </div>
+
+    <input type="submit" class="boton" value="Calcular">
+  </form>
+
+</div>
+
+</body>
+</html>
+
+
